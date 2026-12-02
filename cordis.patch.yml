@@ -1,0 +1,3 @@
+- insert:
+    - id: session-shred
+      name: '@local/session-shred'

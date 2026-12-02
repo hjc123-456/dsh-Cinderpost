@@ -1,0 +1,22 @@
+# dependencies / build artifacts
+node_modules/
+dist/
+build/
+*.log
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# local secrets (never commit tokens or credentials)
+.env
+.env.*
+*.token
+*.pem

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Session shred",
+    "description": "Adds a shred action to every conversation row and raises Windows desktop notifications for approval waits and turn completions. Shredding permanently destroys the session log, its projection cache, its workspace registry row, and the whole session working directory. Nothing is written to memory.",
+    "detail": "docs/DETAIL.md"
+  },
+  "shred": {
+    "button": "Shred",
+    "confirmTitle": "Permanently delete this conversation?",
+    "confirmBody": "This action is immediate and irreversible. It destroys all data of this conversation: the session log, local caches, derived projections, and the entire session working directory including every artifact inside it. No record is written to memory. The conversation cannot be recovered by any means.",
+    "confirmLabel": "Permanently delete",
+    "cancel": "Cancel",
+    "shredding": "Shredding…",
+    "done": "Conversation destroyed.",
+    "failed": "Shred failed",
+    "approvalTitle": "Approval required",
+    "approvalBody": "An operation is waiting for your approval.",
+    "doneTitle": "Task completed"
+  }
+}
